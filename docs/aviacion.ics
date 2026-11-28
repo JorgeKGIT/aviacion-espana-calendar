@@ -6,65 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:Eventos de Aviación en España
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:1ª Lliga Catalana de Ral·li 2026 — Sabadell
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-DTSTAMP:20261128T145902Z
-UID:3180f4c7a3cab3499e96@aviacion-espana-calendar
-DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
- a anuncia para el sábado 28 de noviembre de 2026 la 1ª Lliga Catalana de
-  Ral·li\, prueba de vuelo a motor en el Aeropuerto de Sabadell. El calend
- ario oficial la encuadra en las categorías Ral·li y Vol a Motor\, y señ
- ala como organizador al Aeroclub Barcelona-Sabadell. El programa\, el hora
- rio y la inscripción todavía no se han publicado. La Federació Aèria C
- atalana anuncia para el sábado 28 de noviembre de 2026 la 1ª Lliga Catal
- ana de Ral·li\, prueba de vuelo a motor en el Aeropuerto de Sabadell. El 
- calendario oficial la encuadra en las categorías Ral·li y Vol a Motor\, 
- y señala como organizador al Aeroclub Barcelona-Sabadell. El programa\, e
- l horario y la inscripción todavía no se han publicado. La Federació A
- èria Catalana anuncia para el sábado 28 de noviembre de 2026 la 1ª Llig
- a Catalana de Ral·li\, prueba de vuelo a motor en el Aeropuerto de Sabade
- ll. El calendario oficial la encuadra en las categorías Ral·li y Vol a M
- otor\, y señala como organizador al Aeroclub Barcelona-Sabadell. El progr
- ama\, el horario y la inscripción todavía no se han publicado. 1ª Lliga
-  Catalana de Ral·li 2026 Primera prueba de la Lliga Catalana de Ral·li d
- e vuelo a motor\, anunciada en el calendario oficial de la Federació Aèr
- ia Catalana . Fecha: sábado 28 de noviembre de 2026 Lugar: Aeropuerto de 
- Sabadell (LELL)\, Carretera de Bellaterra s/n\, 08205 Sabadell\, Barcelona
-  Organiza: Aeroclub Barcelona-Sabadell Categorías en el calendario FAC: R
- al·li\, Vol a Motor El programa\, el horario\, el reglamento de la prueba
-  y el modo de inscripción todavía no aparecen en la ficha del calendario
-  ni en la web del Aeroclub Barcelona-Sabadell. Iremos actualizando la info
- rmación a medida que el organizador la publique. 1ª Lliga Catalana de Ra
- l·li 2026 Primera prueba de la Lliga Catalana de Ral·li de vuelo a motor
- \, anunciada en el calendario oficial de la Federació Aèria Catalana . F
- echa: sábado 28 de noviembre de 2026 Lugar: Aeropuerto de Sabadell (LELL)
- \, Carretera de Bellaterra s/n\, 08205 Sabadell\, Barcelona Organiza: Aero
- club Barcelona-Sabadell Categorías en el calendario FAC: Ral·li\, Vol a 
- Motor El programa\, el horario\, el reglamento de la prueba y el modo de i
- nscripción todavía no aparecen en la ficha del calendario ni en la web d
- el Aeroclub Barcelona-Sabadell. Iremos actualizando la información a medi
- da que el organizador la publique. 1ª Lliga Catalana de Ral·li 2026 Prim
- era prueba de la Lliga Catalana de Ral·li de vuelo a motor\, anunciada en
-  el calendario oficial de la Federació Aèria Catalana . Fecha: sábado 2
- 8 de noviembre de 2026 Lugar: Aeropuerto de Sabadell (LELL)\, Carretera de
-  Bellaterra s/n\, 08205 Sabadell\, Barcelona Organiza: Aeroclub Barcelona-
- Sabadell Categorías en el calendario FAC: Ral·li\, Vol a Motor El progra
- ma\, el horario\, el reglamento de la prueba y el modo de inscripción tod
- avía no aparecen en la ficha del calendario ni en la web del Aeroclub Bar
- celona-Sabadell. Iremos actualizando la información a medida que el organ
- izador la publique.\n\nFuente: https://www.preparaulm.com/eventos-aeronaut
- icos/lliga-catalana-ralli-1-sabadell-2026
-LOCATION:Aeropuerto de Sabadell (LELL)\, Carretera de Bellaterra s/n\, 082
- 05 Sabadell\, Barcelona
-URL:https://www.preparaulm.com/eventos-aeronauticos/lliga-catalana-ralli-1
- -sabadell-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Centenario de la Patrulla Atlántida — Melilla
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261130
-DTSTAMP:20261128T145902Z
+DTSTAMP:20261128T233403Z
 UID:080106f422c6a248c52e@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nMelilla conmemora el centena
  rio de la Patrulla Atlántida. Melilla conmemora el centenario de la Patru
@@ -151,86 +96,10 @@ URL:https://www.preparaulm.com/eventos-aeronauticos/patrulla-atlantida-202
  6
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Exposición Centenario de los Grandes Vuelos — Melilla
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-DTSTAMP:20261128T145902Z
-UID:83f9f5d979be50d386ff@aviacion-espana-calendar
-DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl calendario del Ejército 
- del Aire y del Espacio anuncia una exposición del Centenario de los Grand
- es Vuelos en Melilla. El calendario del Ejército del Aire y del Espacio a
- nuncia una exposición del Centenario de los Grandes Vuelos en Melilla. El
-  calendario del Ejército del Aire y del Espacio anuncia una exposición d
- el Centenario de los Grandes Vuelos en Melilla. La exposición El calendar
- io del Ejército del Aire y del Espacio anuncia una exposición del Centen
- ario de los Grandes Vuelos en Melilla. Lleva por título «Volar\, histori
- a de una aventura» y está dedicada a la Patrulla Atlántida\, que parti
- ó de Mar Chica en 1926. Según el anuncio de junio\, reunirá objetos per
- sonales\, documentación y material aeronáutico de los pilotos y de la tr
- avesía. La muestra contará con fondos del Museo del Aire y del Espacio\,
-  la mayoría declarados bienes de interés cultural. Habrá maquetas origi
- nales a escala\, objetos de época\, documentos históricos\, cartelería 
- temática y una proyección audiovisual\, según explicó la consejera de 
- Cultura de la Ciudad Autónoma a MelillaHoy. Fechas Del 28 de noviembre al
-  11 de diciembre de 2026. Sede La sede prevista es el Hospital del Rey\, e
- n Melilla La Vieja (calle Miguel Acosta). Así lo publicaron el Gobierno d
- e la Ciudad Autónoma y el Ejército del Aire y del Espacio en la reunión
-  de coordinación de junio\, y está pendiente de confirmación oficial. V
- isita Todavía no se han publicado los horarios ni las condiciones de acce
- so. Fuentes Centenario de los Grandes Vuelos: «Melilla se suma al Centena
- rio» MelillaHoy: «El Ejército conmemorará el centenario del vuelo de l
- a ‘Patrulla Atlántida’ con una muestra en Melilla» El Faro de Melill
- a\, junio de 2026 Iremos actualizando la información a medida que el orga
- nizador la publique. La exposición El calendario del Ejército del Aire y
-  del Espacio anuncia una exposición del Centenario de los Grandes Vuelos 
- en Melilla. Lleva por título «Volar\, historia de una aventura» y está
-  dedicada a la Patrulla Atlántida\, que partió de Mar Chica en 1926. Seg
- ún el anuncio de junio\, reunirá objetos personales\, documentación y m
- aterial aeronáutico de los pilotos y de la travesía. La muestra contará
-  con fondos del Museo del Aire y del Espacio\, la mayoría declarados bien
- es de interés cultural. Habrá maquetas originales a escala\, objetos de 
- época\, documentos históricos\, cartelería temática y una proyección 
- audiovisual\, según explicó la consejera de Cultura de la Ciudad Autóno
- ma a MelillaHoy. Fechas Del 28 de noviembre al 11 de diciembre de 2026. Se
- de La sede prevista es el Hospital del Rey\, en Melilla La Vieja (calle Mi
- guel Acosta). Así lo publicaron el Gobierno de la Ciudad Autónoma y el E
- jército del Aire y del Espacio en la reunión de coordinación de junio\,
-  y está pendiente de confirmación oficial. Visita Todavía no se han pub
- licado los horarios ni las condiciones de acceso. Fuentes Centenario de lo
- s Grandes Vuelos: «Melilla se suma al Centenario» MelillaHoy: «El Ejér
- cito conmemorará el centenario del vuelo de la ‘Patrulla Atlántida’ 
- con una muestra en Melilla» El Faro de Melilla\, junio de 2026 Iremos act
- ualizando la información a medida que el organizador la publique. La expo
- sición El calendario del Ejército del Aire y del Espacio anuncia una exp
- osición del Centenario de los Grandes Vuelos en Melilla. Lleva por títul
- o «Volar\, historia de una aventura» y está dedicada a la Patrulla Atl
- ántida\, que partió de Mar Chica en 1926. Según el anuncio de junio\, r
- eunirá objetos personales\, documentación y material aeronáutico de los
-  pilotos y de la travesía. La muestra contará con fondos del Museo del A
- ire y del Espacio\, la mayoría declarados bienes de interés cultural. Ha
- brá maquetas originales a escala\, objetos de época\, documentos histór
- icos\, cartelería temática y una proyección audiovisual\, según explic
- ó la consejera de Cultura de la Ciudad Autónoma a MelillaHoy. Fechas Del
-  28 de noviembre al 11 de diciembre de 2026. Sede La sede prevista es el H
- ospital del Rey\, en Melilla La Vieja (calle Miguel Acosta). Así lo publi
- caron el Gobierno de la Ciudad Autónoma y el Ejército del Aire y del Esp
- acio en la reunión de coordinación de junio\, y está pendiente de confi
- rmación oficial. Visita Todavía no se han publicado los horarios ni las 
- condiciones de acceso. Fuentes Centenario de los Grandes Vuelos: «Melilla
-  se suma al Centenario» MelillaHoy: «El Ejército conmemorará el centen
- ario del vuelo de la ‘Patrulla Atlántida’ con una muestra en Melilla
- » El Faro de Melilla\, junio de 2026 Iremos actualizando la información 
- a medida que el organizador la publique.\n\nFuente: https://www.preparaulm
- .com/eventos-aeronauticos/grandes-vuelos-melilla-2026
-LOCATION:Hospital del Rey\, Melilla La Vieja\, Melilla (previsto)
-URL:https://www.preparaulm.com/eventos-aeronauticos/grandes-vuelos-melilla
- -2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:III Congreso Internacional Aeroespacial de Canarias — CIAC 2026
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261128T145902Z
+DTSTAMP:20261128T233403Z
 UID:fcdd33027115fb9cd415@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nCIAC 2026 se celebra el 3 y 
  4 de diciembre en el Instituto Tecnológico y de Energías Renovables (ITE
@@ -320,7 +189,7 @@ BEGIN:VEVENT
 SUMMARY:FIO Exhibición de Vuelo — Diciembre 2026
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261128T145902Z
+DTSTAMP:20261128T233403Z
 UID:de79ac64409fd54137e9@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Fundación Infante de Orl
  eans celebra su exhibición mensual de vuelo en el Aeródromo de Cuatro Vi
@@ -404,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:1ª Lliga Catalana de ANR 2026 — Igualada-Òdena
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261128T145902Z
+DTSTAMP:20261128T233403Z
 UID:8231562cd5f357f32a6a@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 12 de diciembre de 2026 la 1ª Lliga Catalana de ANR (Ai
@@ -478,7 +347,7 @@ BEGIN:VEVENT
 SUMMARY:Campeonato de España ASC Open - Christmas Race 2026
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261128T145902Z
+DTSTAMP:20261128T233403Z
 UID:051f4470e6164235a8c5@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Christmas Race es la prue
  ba puntuable para el Campeonato de España de Air Sport Challenge (ASC)\, 
@@ -552,7 +421,7 @@ SUMMARY:PAC Obert de Navidad — Llegada de Papá Noel al Aeropuerto de Sa
  badell
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261128T145902Z
+DTSTAMP:20261128T233403Z
 UID:d7eb9ddd2c12879a1c9f@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl domingo 20 de diciembre d
  e 2026 la Fundació Parc Aeronàutic de Catalunya celebra su PAC Obert de 
@@ -665,7 +534,7 @@ BEGIN:VEVENT
 SUMMARY:2ª Lliga Catalana de ANR 2027 — Moià
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261128T145902Z
+DTSTAMP:20261128T233403Z
 UID:a7865d8c1c97c39ffb58@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 23 de enero de 2027 la 2ª Lliga Catalana de ANR (Air Na
@@ -713,7 +582,7 @@ BEGIN:VEVENT
 SUMMARY:2ª Lliga Catalana de Ral·li 2027 — Sabadell
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261128T145902Z
+DTSTAMP:20261128T233403Z
 UID:a571a29a68c297233173@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 20 de febrero de 2027 la 2ª Lliga Catalana de Ral·li\,
@@ -765,7 +634,7 @@ BEGIN:VEVENT
 SUMMARY:Motril Airshow 2027
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
-DTSTAMP:20261128T145902Z
+DTSTAMP:20261128T233403Z
 UID:9d34db80c5ba57c65f5e@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl Festival Aéreo Internaci
  onal de Motril celebra su XXI edición el domingo 27 de junio de 2027 en l
@@ -885,7 +754,7 @@ BEGIN:VEVENT
 SUMMARY:Grand Prix Club Class La Cerdanya 2027 — Vuelo a vela
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270912
-DTSTAMP:20261128T145902Z
+DTSTAMP:20261128T233403Z
 UID:7d9586aa47d97c271a07@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nDel 5 al 11 de septiembre de
   2027 el aeródromo de La Cerdanya acoge el Grand Prix Club Class \, una c
@@ -996,7 +865,7 @@ BEGIN:VEVENT
 SUMMARY:Festa al Cel 2027 — Salou
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
-DTSTAMP:20261128T145902Z
+DTSTAMP:20261128T233403Z
 UID:f2b690761dd11b4ca259@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nFesta al Cel vuelve a Salou 
  (Tarragona) del 17 al 19 de septiembre de 2027 . La organización ha anunc
