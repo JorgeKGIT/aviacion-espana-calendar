@@ -9,7 +9,7 @@ BEGIN:VEVENT
 SUMMARY:1ª Lliga Catalana de ANR 2026 — Igualada-Òdena
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261209T033355Z
+DTSTAMP:20261209T195444Z
 UID:8231562cd5f357f32a6a@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 12 de diciembre de 2026 la 1ª Lliga Catalana de ANR (Ai
@@ -83,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:Campeonato de España ASC Open - Christmas Race 2026
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261209T033355Z
+DTSTAMP:20261209T195444Z
 UID:051f4470e6164235a8c5@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Christmas Race es la prue
  ba puntuable para el Campeonato de España de Air Sport Challenge (ASC)\, 
@@ -157,7 +157,7 @@ SUMMARY:PAC Obert de Navidad — Llegada de Papá Noel al Aeropuerto de Sa
  badell
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261209T033355Z
+DTSTAMP:20261209T195444Z
 UID:d7eb9ddd2c12879a1c9f@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl domingo 20 de diciembre d
  e 2026 la Fundació Parc Aeronàutic de Catalunya celebra su PAC Obert de 
@@ -267,10 +267,86 @@ URL:https://www.preparaulm.com/eventos-aeronauticos/pac-obert-navidad-saba
  dell-2026
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Fly-in San Antón Abad Olocau 2027
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+DTSTAMP:20261209T195444Z
+UID:54de2ea568e70ec693df@aviacion-espana-calendar
+DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl Aeródromo de Olocau orga
+ niza el Fly-in San Antón Abad 2027 el sábado 16 y el domingo 17 de enero
+  de 2027\, un fin de semana que combina aviación\, tradición y actividad
+ es festivas. Según la agenda de AEPAL\, la recepción de participantes ar
+ ranca el sábado a las 10:00 h. El Aeródromo de Olocau organiza el Fly-in
+  San Antón Abad 2027 el sábado 16 y el domingo 17 de enero de 2027\, un 
+ fin de semana que combina aviación\, tradición y actividades festivas. S
+ egún la agenda de AEPAL\, la recepción de participantes arranca el sába
+ do a las 10:00 h. El Aeródromo de Olocau organiza el Fly-in San Antón Ab
+ ad 2027 el sábado 16 y el domingo 17 de enero de 2027\, un fin de semana 
+ que combina aviación\, tradición y actividades festivas. Según la agend
+ a de AEPAL\, la recepción de participantes arranca el sábado a las 10:00
+  h. El encuentro El Aeródromo de Olocau (Valencia) organiza el Fly-in San
+  Antón Abad 2027 \, una jornada que combina aviación\, tradición y acti
+ vidades festivas en torno a la festividad de San Antón. Fechas Sábado 16
+  y domingo 17 de enero de 2027 \, según la agenda de AEPAL\, que reproduc
+ e el anuncio del aeródromo. Programa anunciado Sábado 16 Recepción de l
+ os participantes en el aeródromo a partir de las 10:00 h . Entrega de cam
+ isetas del evento . Picoteo. Encendido de la hoguera de San Antón . Cena 
+ y música en directo . Durante la noche\, la tradicional reposición de em
+ butido de la tierra sobre las brasas de San Antón . Domingo 17 Mascletà 
+ a las 14:00 h \, a cargo de la pirotecnia. Reparto de ollas . Precio y ser
+ vicios Participación: 40 € + cena (precio de la cena por definir) . El 
+ aeródromo dispone de gasolina 98 para los participantes. Pendiente de con
+ firmar Precio de la cena : el anuncio indica que está por definir. Proced
+ imiento de inscripción y datos de contacto del aeródromo: no figuran en 
+ el anuncio consultado. Información operativa (frecuencia\, pista\, PPR): 
+ consulta al aeródromo antes de planificar el vuelo. Iremos actualizando l
+ a información a medida que el organizador la publique. Más información 
+ Anuncio en la agenda de AEPAL El encuentro El Aeródromo de Olocau (Valenc
+ ia) organiza el Fly-in San Antón Abad 2027 \, una jornada que combina avi
+ ación\, tradición y actividades festivas en torno a la festividad de San
+  Antón. Fechas Sábado 16 y domingo 17 de enero de 2027 \, según la agen
+ da de AEPAL\, que reproduce el anuncio del aeródromo. Programa anunciado 
+ Sábado 16 Recepción de los participantes en el aeródromo a partir de la
+ s 10:00 h . Entrega de camisetas del evento . Picoteo. Encendido de la hog
+ uera de San Antón . Cena y música en directo . Durante la noche\, la tra
+ dicional reposición de embutido de la tierra sobre las brasas de San Ant
+ ón . Domingo 17 Mascletà a las 14:00 h \, a cargo de la pirotecnia. Repa
+ rto de ollas . Precio y servicios Participación: 40 € + cena (precio de
+  la cena por definir) . El aeródromo dispone de gasolina 98 para los part
+ icipantes. Pendiente de confirmar Precio de la cena : el anuncio indica qu
+ e está por definir. Procedimiento de inscripción y datos de contacto del
+  aeródromo: no figuran en el anuncio consultado. Información operativa (
+ frecuencia\, pista\, PPR): consulta al aeródromo antes de planificar el v
+ uelo. Iremos actualizando la información a medida que el organizador la p
+ ublique. Más información Anuncio en la agenda de AEPAL El encuentro El A
+ eródromo de Olocau (Valencia) organiza el Fly-in San Antón Abad 2027 \, 
+ una jornada que combina aviación\, tradición y actividades festivas en t
+ orno a la festividad de San Antón. Fechas Sábado 16 y domingo 17 de ener
+ o de 2027 \, según la agenda de AEPAL\, que reproduce el anuncio del aer
+ ódromo. Programa anunciado Sábado 16 Recepción de los participantes en 
+ el aeródromo a partir de las 10:00 h . Entrega de camisetas del evento . 
+ Picoteo. Encendido de la hoguera de San Antón . Cena y música en directo
+  . Durante la noche\, la tradicional reposición de embutido de la tierra 
+ sobre las brasas de San Antón . Domingo 17 Mascletà a las 14:00 h \, a c
+ argo de la pirotecnia. Reparto de ollas . Precio y servicios Participació
+ n: 40 € + cena (precio de la cena por definir) . El aeródromo dispone d
+ e gasolina 98 para los participantes. Pendiente de confirmar Precio de la 
+ cena : el anuncio indica que está por definir. Procedimiento de inscripci
+ ón y datos de contacto del aeródromo: no figuran en el anuncio consultad
+ o. Información operativa (frecuencia\, pista\, PPR): consulta al aeródro
+ mo antes de planificar el vuelo. Iremos actualizando la información a med
+ ida que el organizador la publique. Más información Anuncio en la agenda
+  de AEPAL\n\nFuente: https://www.preparaulm.com/eventos-aeronauticos/fly-i
+ n-san-anton-abad-olocau-2027
+LOCATION:Aeródromo de Olocau\, Olocau (Valencia\, España)
+URL:https://www.preparaulm.com/eventos-aeronauticos/fly-in-san-anton-abad-
+ olocau-2027
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:2ª Lliga Catalana de ANR 2027 — Moià
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261209T033355Z
+DTSTAMP:20261209T195444Z
 UID:a7865d8c1c97c39ffb58@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 23 de enero de 2027 la 2ª Lliga Catalana de ANR (Air Na
@@ -318,7 +394,7 @@ BEGIN:VEVENT
 SUMMARY:2ª Lliga Catalana de Ral·li 2027 — Sabadell
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261209T033355Z
+DTSTAMP:20261209T195444Z
 UID:a571a29a68c297233173@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 20 de febrero de 2027 la 2ª Lliga Catalana de Ral·li\,
@@ -370,7 +446,7 @@ BEGIN:VEVENT
 SUMMARY:Motril Airshow 2027
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
-DTSTAMP:20261209T033355Z
+DTSTAMP:20261209T195444Z
 UID:9d34db80c5ba57c65f5e@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl Festival Aéreo Internaci
  onal de Motril celebra su XXI edición el domingo 27 de junio de 2027 en l
@@ -490,7 +566,7 @@ BEGIN:VEVENT
 SUMMARY:Grand Prix Club Class La Cerdanya 2027 — Vuelo a vela
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270912
-DTSTAMP:20261209T033355Z
+DTSTAMP:20261209T195444Z
 UID:7d9586aa47d97c271a07@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nDel 5 al 11 de septiembre de
   2027 el aeródromo de La Cerdanya acoge el Grand Prix Club Class \, una c
@@ -601,7 +677,7 @@ BEGIN:VEVENT
 SUMMARY:Festa al Cel 2027 — Salou
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
-DTSTAMP:20261209T033355Z
+DTSTAMP:20261209T195444Z
 UID:f2b690761dd11b4ca259@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nFesta al Cel vuelve a Salou 
  (Tarragona) del 17 al 19 de septiembre de 2027 . La organización ha anunc
