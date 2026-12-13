@@ -6,84 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:Eventos de Aviación en España
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:1ª Lliga Catalana de ANR 2026 — Igualada-Òdena
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261212T213010Z
-UID:8231562cd5f357f32a6a@aviacion-espana-calendar
-DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
- a anuncia para el 12 de diciembre de 2026 la 1ª Lliga Catalana de ANR (Ai
- r Navigation Race) en el Aeródromo de Igualada-Òdena. En el mismo calend
- ario\, y el mismo día en ese aeródromo\, la FAC lista también como entr
- ada aparte el Campeonato de España de Air Sport Challenge (Christmas Race
-  2026\, 12 y 13 de diciembre). Son dos disciplinas distintas (ANR y ASC) p
- ublicadas como eventos separados. El programa y la inscripción de la prue
- ba de la liga todavía no se han publicado. La Federació Aèria Catalana 
- anuncia para el 12 de diciembre de 2026 la 1ª Lliga Catalana de ANR (Air 
- Navigation Race) en el Aeródromo de Igualada-Òdena. En el mismo calendar
- io\, y el mismo día en ese aeródromo\, la FAC lista también como entrad
- a aparte el Campeonato de España de Air Sport Challenge (Christmas Race 2
- 026\, 12 y 13 de diciembre). Son dos disciplinas distintas (ANR y ASC) pub
- licadas como eventos separados. El programa y la inscripción de la prueba
-  de la liga todavía no se han publicado. La Federació Aèria Catalana an
- uncia para el 12 de diciembre de 2026 la 1ª Lliga Catalana de ANR (Air Na
- vigation Race) en el Aeródromo de Igualada-Òdena. En el mismo calendario
- \, y el mismo día en ese aeródromo\, la FAC lista también como entrada 
- aparte el Campeonato de España de Air Sport Challenge (Christmas Race 202
- 6\, 12 y 13 de diciembre). Son dos disciplinas distintas (ANR y ASC) publi
- cadas como eventos separados. El programa y la inscripción de la prueba d
- e la liga todavía no se han publicado. 1ª Lliga Catalana de ANR 2026 Pri
- mera prueba de la Lliga Catalana de ANR (Air Navigation Race) de vuelo a m
- otor\, anunciada en el calendario oficial de la Federació Aèria Catalana
-  . Fecha: 12 de diciembre de 2026 Lugar: Aeródromo de Igualada-Òdena (LE
- IG)\, 08711 Òdena\, Barcelona Categorías en el calendario FAC: ANR\, Vol
-  a Motor Relación con la Christmas Race Ese mismo fin de semana\, en el m
- ismo aeródromo\, la FAC publica como entrada distinta el Campeonato de Es
- paña de Air Sport Challenge — Christmas Race 2026 (12 y 13 de diciembre
- ). ANR y ASC son disciplinas diferentes\, y de momento las tratamos como p
- ruebas distintas. Iremos actualizando la información si el organizador ac
- lara que una cuenta para la otra o que se disputan en paralelo. El program
- a\, el horario\, el organizador de club y el modo de inscripción de esta 
- prueba de la liga todavía no aparecen en la ficha del calendario. Iremos 
- actualizando la información a medida que el organizador la publique. 1ª 
- Lliga Catalana de ANR 2026 Primera prueba de la Lliga Catalana de ANR (Air
-  Navigation Race) de vuelo a motor\, anunciada en el calendario oficial de
-  la Federació Aèria Catalana . Fecha: 12 de diciembre de 2026 Lugar: Aer
- ódromo de Igualada-Òdena (LEIG)\, 08711 Òdena\, Barcelona Categorías e
- n el calendario FAC: ANR\, Vol a Motor Relación con la Christmas Race Ese
-  mismo fin de semana\, en el mismo aeródromo\, la FAC publica como entrad
- a distinta el Campeonato de España de Air Sport Challenge — Christmas R
- ace 2026 (12 y 13 de diciembre). ANR y ASC son disciplinas diferentes\, y 
- de momento las tratamos como pruebas distintas. Iremos actualizando la inf
- ormación si el organizador aclara que una cuenta para la otra o que se di
- sputan en paralelo. El programa\, el horario\, el organizador de club y el
-  modo de inscripción de esta prueba de la liga todavía no aparecen en la
-  ficha del calendario. Iremos actualizando la información a medida que el
-  organizador la publique. 1ª Lliga Catalana de ANR 2026 Primera prueba de
-  la Lliga Catalana de ANR (Air Navigation Race) de vuelo a motor\, anuncia
- da en el calendario oficial de la Federació Aèria Catalana . Fecha: 12 d
- e diciembre de 2026 Lugar: Aeródromo de Igualada-Òdena (LEIG)\, 08711 Ò
- dena\, Barcelona Categorías en el calendario FAC: ANR\, Vol a Motor Relac
- ión con la Christmas Race Ese mismo fin de semana\, en el mismo aeródrom
- o\, la FAC publica como entrada distinta el Campeonato de España de Air S
- port Challenge — Christmas Race 2026 (12 y 13 de diciembre). ANR y ASC s
- on disciplinas diferentes\, y de momento las tratamos como pruebas distint
- as. Iremos actualizando la información si el organizador aclara que una c
- uenta para la otra o que se disputan en paralelo. El programa\, el horario
- \, el organizador de club y el modo de inscripción de esta prueba de la l
- iga todavía no aparecen en la ficha del calendario. Iremos actualizando l
- a información a medida que el organizador la publique.\n\nFuente: https:/
- /www.preparaulm.com/eventos-aeronauticos/lliga-catalana-anr-1-igualada-202
- 6
-LOCATION:Aeródromo de Igualada-Òdena (LEIG)\, 08711 Òdena\, Barcelona
-URL:https://www.preparaulm.com/eventos-aeronauticos/lliga-catalana-anr-1-i
- gualada-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Campeonato de España ASC Open - Christmas Race 2026
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261212T213010Z
+DTSTAMP:20261213T072806Z
 UID:051f4470e6164235a8c5@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Christmas Race es la prue
  ba puntuable para el Campeonato de España de Air Sport Challenge (ASC)\, 
@@ -157,7 +83,7 @@ SUMMARY:PAC Obert de Navidad — Llegada de Papá Noel al Aeropuerto de Sa
  badell
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261212T213010Z
+DTSTAMP:20261213T072806Z
 UID:d7eb9ddd2c12879a1c9f@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl domingo 20 de diciembre d
  e 2026 la Fundació Parc Aeronàutic de Catalunya celebra su PAC Obert de 
@@ -270,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:Fly-in San Antón Abad Olocau 2027
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261212T213010Z
+DTSTAMP:20261213T072806Z
 UID:54de2ea568e70ec693df@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl Aeródromo de Olocau orga
  niza el Fly-in San Antón Abad 2027 el sábado 16 y el domingo 17 de enero
@@ -346,7 +272,7 @@ BEGIN:VEVENT
 SUMMARY:2ª Lliga Catalana de ANR 2027 — Moià
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261212T213010Z
+DTSTAMP:20261213T072806Z
 UID:a7865d8c1c97c39ffb58@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 23 de enero de 2027 la 2ª Lliga Catalana de ANR (Air Na
@@ -394,7 +320,7 @@ BEGIN:VEVENT
 SUMMARY:2ª Lliga Catalana de Ral·li 2027 — Sabadell
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261212T213010Z
+DTSTAMP:20261213T072806Z
 UID:a571a29a68c297233173@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 20 de febrero de 2027 la 2ª Lliga Catalana de Ral·li\,
@@ -446,7 +372,7 @@ BEGIN:VEVENT
 SUMMARY:Motril Airshow 2027
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
-DTSTAMP:20261212T213010Z
+DTSTAMP:20261213T072806Z
 UID:9d34db80c5ba57c65f5e@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl Festival Aéreo Internaci
  onal de Motril celebra su XXI edición el domingo 27 de junio de 2027 en l
@@ -566,7 +492,7 @@ BEGIN:VEVENT
 SUMMARY:Grand Prix Club Class La Cerdanya 2027 — Vuelo a vela
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270912
-DTSTAMP:20261212T213010Z
+DTSTAMP:20261213T072806Z
 UID:7d9586aa47d97c271a07@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nDel 5 al 11 de septiembre de
   2027 el aeródromo de La Cerdanya acoge el Grand Prix Club Class \, una c
@@ -677,7 +603,7 @@ BEGIN:VEVENT
 SUMMARY:Festa al Cel 2027 — Salou
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
-DTSTAMP:20261212T213010Z
+DTSTAMP:20261213T072806Z
 UID:f2b690761dd11b4ca259@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nFesta al Cel vuelve a Salou 
  (Tarragona) del 17 al 19 de septiembre de 2027 . La organización ha anunc
