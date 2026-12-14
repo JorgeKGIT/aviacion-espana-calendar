@@ -6,84 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Eventos de Aviación en España
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-SUMMARY:Campeonato de España ASC Open - Christmas Race 2026
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-DTSTAMP:20261213T205136Z
-UID:051f4470e6164235a8c5@aviacion-espana-calendar
-DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Christmas Race es la prue
- ba puntuable para el Campeonato de España de Air Sport Challenge (ASC)\, 
- una disciplina que combina rally aéreo con aterrizajes de precisión y se
- guimiento en tiempo real. Se celebra en el Aeródromo de Igualada-Òdena y
-  está abierta a tripulaciones de dos personas con aeronaves ULM y de avia
- ción general (ala fija\, autogiros y trikes). En paralelo se organiza una
-  prueba de iniciación abierta a cualquier piloto o navegante que quiera d
- escubrir el formato ASC. La Christmas Race es la prueba puntuable para el 
- Campeonato de España de Air Sport Challenge (ASC)\, una disciplina que co
- mbina rally aéreo con aterrizajes de precisión y seguimiento en tiempo r
- eal. Se celebra en el Aeródromo de Igualada-Òdena y está abierta a trip
- ulaciones de dos personas con aeronaves ULM y de aviación general (ala fi
- ja\, autogiros y trikes). En paralelo se organiza una prueba de iniciació
- n abierta a cualquier piloto o navegante que quiera descubrir el formato A
- SC. La Christmas Race es la prueba puntuable para el Campeonato de España
-  de Air Sport Challenge (ASC)\, una disciplina que combina rally aéreo co
- n aterrizajes de precisión y seguimiento en tiempo real. Se celebra en el
-  Aeródromo de Igualada-Òdena y está abierta a tripulaciones de dos pers
- onas con aeronaves ULM y de aviación general (ala fija\, autogiros y trik
- es). En paralelo se organiza una prueba de iniciación abierta a cualquier
-  piloto o navegante que quiera descubrir el formato ASC. Christmas Race 20
- 26 - Campeonato de España ASC Open El Aeródromo de Igualada-Òdena vuelv
- e a acoger la Christmas Race \, prueba oficial y puntuable para el Campeon
- ato de España de Air Sport Challenge (ASC) . La disciplina ASC combina el
-  rally aéreo con aterrizajes de precisión y seguimiento de la traza en t
- iempo real\, exigiendo a las tripulaciones planificación\, navegación y 
- pilotaje de precisión. Participación Abierta a aeronaves ULM y de aviaci
- ón general (ala fija\, autogiros y/o trikes). Tripulaciones de dos person
- as (piloto y navegante). Prueba de iniciación paralela\, abierta a cualqu
- ier piloto o navegante que quiera descubrir el formato ASC en un formato s
- encillo y divertido. Organización Organizado por el Aeroclub Anoia Iguala
- da-Òdena junto con la Federació Aèria Catalana y la Real Federación Ae
- ronáutica Española (RFAE) a través de la Comisión Técnica Nacional de
-  ULM. La edición cuenta con retransmisión en directo a través de la org
- anización. Christmas Race 2026 - Campeonato de España ASC Open El Aeród
- romo de Igualada-Òdena vuelve a acoger la Christmas Race \, prueba oficia
- l y puntuable para el Campeonato de España de Air Sport Challenge (ASC) .
-  La disciplina ASC combina el rally aéreo con aterrizajes de precisión y
-  seguimiento de la traza en tiempo real\, exigiendo a las tripulaciones pl
- anificación\, navegación y pilotaje de precisión. Participación Abiert
- a a aeronaves ULM y de aviación general (ala fija\, autogiros y/o trikes)
- . Tripulaciones de dos personas (piloto y navegante). Prueba de iniciació
- n paralela\, abierta a cualquier piloto o navegante que quiera descubrir e
- l formato ASC en un formato sencillo y divertido. Organización Organizado
-  por el Aeroclub Anoia Igualada-Òdena junto con la Federació Aèria Cata
- lana y la Real Federación Aeronáutica Española (RFAE) a través de la C
- omisión Técnica Nacional de ULM. La edición cuenta con retransmisión e
- n directo a través de la organización. Christmas Race 2026 - Campeonato 
- de España ASC Open El Aeródromo de Igualada-Òdena vuelve a acoger la Ch
- ristmas Race \, prueba oficial y puntuable para el Campeonato de España d
- e Air Sport Challenge (ASC) . La disciplina ASC combina el rally aéreo co
- n aterrizajes de precisión y seguimiento de la traza en tiempo real\, exi
- giendo a las tripulaciones planificación\, navegación y pilotaje de prec
- isión. Participación Abierta a aeronaves ULM y de aviación general (ala
-  fija\, autogiros y/o trikes). Tripulaciones de dos personas (piloto y nav
- egante). Prueba de iniciación paralela\, abierta a cualquier piloto o nav
- egante que quiera descubrir el formato ASC en un formato sencillo y divert
- ido. Organización Organizado por el Aeroclub Anoia Igualada-Òdena junto 
- con la Federació Aèria Catalana y la Real Federación Aeronáutica Espa
- ñola (RFAE) a través de la Comisión Técnica Nacional de ULM. La edici
- ón cuenta con retransmisión en directo a través de la organización.\n
- \nFuente: https://www.preparaulm.com/eventos-aeronauticos/campeonato-espan
- a-asc-open-christmas-race-2026
-LOCATION:Aeródromo de Igualada-Òdena (LEIG)\, Òdena\, Barcelona
-URL:https://www.preparaulm.com/eventos-aeronauticos/campeonato-espana-asc-
- open-christmas-race-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:PAC Obert de Navidad — Llegada de Papá Noel al Aeropuerto de Sa
  badell
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261213T205136Z
+DTSTAMP:20261214T074013Z
 UID:d7eb9ddd2c12879a1c9f@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl domingo 20 de diciembre d
  e 2026 la Fundació Parc Aeronàutic de Catalunya celebra su PAC Obert de 
@@ -196,7 +123,7 @@ BEGIN:VEVENT
 SUMMARY:Fly-in San Antón Abad Olocau 2027
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261213T205136Z
+DTSTAMP:20261214T074013Z
 UID:54de2ea568e70ec693df@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl Aeródromo de Olocau orga
  niza el Fly-in San Antón Abad 2027 el sábado 16 y el domingo 17 de enero
@@ -272,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:2ª Lliga Catalana de ANR 2027 — Moià
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261213T205136Z
+DTSTAMP:20261214T074013Z
 UID:a7865d8c1c97c39ffb58@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 23 de enero de 2027 la 2ª Lliga Catalana de ANR (Air Na
@@ -320,7 +247,7 @@ BEGIN:VEVENT
 SUMMARY:2ª Lliga Catalana de Ral·li 2027 — Sabadell
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261213T205136Z
+DTSTAMP:20261214T074013Z
 UID:a571a29a68c297233173@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 20 de febrero de 2027 la 2ª Lliga Catalana de Ral·li\,
@@ -372,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:Motril Airshow 2027
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
-DTSTAMP:20261213T205136Z
+DTSTAMP:20261214T074013Z
 UID:9d34db80c5ba57c65f5e@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl Festival Aéreo Internaci
  onal de Motril celebra su XXI edición el domingo 27 de junio de 2027 en l
@@ -492,7 +419,7 @@ BEGIN:VEVENT
 SUMMARY:Grand Prix Club Class La Cerdanya 2027 — Vuelo a vela
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270912
-DTSTAMP:20261213T205136Z
+DTSTAMP:20261214T074013Z
 UID:7d9586aa47d97c271a07@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nDel 5 al 11 de septiembre de
   2027 el aeródromo de La Cerdanya acoge el Grand Prix Club Class \, una c
@@ -603,7 +530,7 @@ BEGIN:VEVENT
 SUMMARY:Festa al Cel 2027 — Salou
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
-DTSTAMP:20261213T205136Z
+DTSTAMP:20261214T074013Z
 UID:f2b690761dd11b4ca259@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nFesta al Cel vuelve a Salou 
  (Tarragona) del 17 al 19 de septiembre de 2027 . La organización ha anunc
