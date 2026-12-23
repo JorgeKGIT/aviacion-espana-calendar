@@ -9,7 +9,7 @@ BEGIN:VEVENT
 SUMMARY:Fly-in San Antón Abad Olocau 2027
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261222T225536Z
+DTSTAMP:20261223T130215Z
 UID:54de2ea568e70ec693df@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl Aeródromo de Olocau orga
  niza el Fly-in San Antón Abad 2027 el sábado 16 y el domingo 17 de enero
@@ -85,7 +85,7 @@ BEGIN:VEVENT
 SUMMARY:2ª Lliga Catalana de ANR 2027 — Moià
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261222T225536Z
+DTSTAMP:20261223T130215Z
 UID:a7865d8c1c97c39ffb58@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 23 de enero de 2027 la 2ª Lliga Catalana de ANR (Air Na
@@ -133,7 +133,7 @@ BEGIN:VEVENT
 SUMMARY:2ª Lliga Catalana de Ral·li 2027 — Sabadell
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261222T225536Z
+DTSTAMP:20261223T130215Z
 UID:a571a29a68c297233173@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nLa Federació Aèria Catalan
  a anuncia para el 20 de febrero de 2027 la 2ª Lliga Catalana de Ral·li\,
@@ -185,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:Motril Airshow 2027
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
-DTSTAMP:20261222T225536Z
+DTSTAMP:20261223T130215Z
 UID:9d34db80c5ba57c65f5e@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nEl Festival Aéreo Internaci
  onal de Motril celebra su XXI edición el domingo 27 de junio de 2027 en l
@@ -305,7 +305,7 @@ BEGIN:VEVENT
 SUMMARY:Grand Prix Club Class La Cerdanya 2027 — Vuelo a vela
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270912
-DTSTAMP:20261222T225536Z
+DTSTAMP:20261223T130215Z
 UID:7d9586aa47d97c271a07@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nDel 5 al 11 de septiembre de
   2027 el aeródromo de La Cerdanya acoge el Grand Prix Club Class \, una c
@@ -416,7 +416,7 @@ BEGIN:VEVENT
 SUMMARY:Festa al Cel 2027 — Salou
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
-DTSTAMP:20261222T225536Z
+DTSTAMP:20261223T130215Z
 UID:f2b690761dd11b4ca259@aviacion-espana-calendar
 DESCRIPTION:Evento obtenido de PreparaULM.\n\nFesta al Cel vuelve a Salou 
  (Tarragona) del 17 al 19 de septiembre de 2027 . La organización ha anunc
