@@ -93,6 +93,59 @@ def clean_text(text):
     return text.strip()
 
 
+def extract_description(sobre):
+    parts = []
+
+    for element in sobre.next_elements:
+        if (
+            hasattr(element, "name")
+            and element.name in ["h2", "h3"]
+            and element is not sobre
+        ):
+            break
+
+        if getattr(element, "name", None) in [
+            "script",
+            "style",
+        ]:
+            continue
+
+        if getattr(element, "name", None) is not None:
+            continue
+
+        parent_heading = getattr(
+            element,
+            "find_parent",
+            None,
+        )
+
+        if (
+            parent_heading
+            and parent_heading(
+                ["h2", "h3"]
+            ) is sobre
+        ):
+            continue
+
+        text = clean_text(str(element))
+
+        if not text:
+            continue
+
+        normalized = text.lower()
+
+        if parts and normalized == parts[-1][0]:
+            continue
+
+        parts.append(
+            (normalized, text)
+        )
+
+    return " ".join(
+        text for _, text in parts
+    )
+
+
 def event_uid(title, start):
     """
     Genera un UID estable.
@@ -260,29 +313,9 @@ def extract_events(html):
                     break
 
             if sobre:
-
-                parts = []
-
-                for element in sobre.find_all_next():
-
-                    if element.name in [
-                        "h2",
-                        "h3",
-                    ] and element != sobre:
-
-                        break
-
-                    text = clean_text(
-                        element.get_text(
-                            " ",
-                            strip=True
-                        )
-                    )
-
-                    if text:
-                        parts.append(text)
-
-                description = " ".join(parts)
+                description = extract_description(
+                    sobre
+                )
 
             # -------------------------
             # GUARDAR
